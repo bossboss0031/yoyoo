@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبة KITABI | تصفح</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Tajawal:wght@300;400;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="card.css">
+    <link rel="stylesheet" href="library.css">
+    <link rel="stylesheet" href="modal.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">KITABI</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="library.html" class="active">المكتبة</a></li>
+                    <li><a href="mybooks.html">كتبي</a></li>
+                    <li><a href="favorites.html">المفضلة</a></li>
+                    <li><a href="cart.html">السلة</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="library-header">
+            <h1>تصفح المجموعة</h1>
+            <p>اكتشف عوالم مجهولة.</p>
+        </div>
+
+        <div class="library-grid">
+            <!-- Book 1 -->
+            <div class="book-card">
+                <a href="book-detail.html?id=1" style="display: block;">
+                    <div class="book-cover">
+                        <img src="photo_2025-12-23_14-33-37.jpg" alt="Nebula Dreams"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </a>
+                <div class="book-info">
+                    <a href="book-detail.html?id=1">
+                        <h3 class="book-title">Nebula Dreams</h3>
+                    </a>
+                    <p class="book-author">A. Stellar</p>
+                    <p class="book-price">$14.99</p>
+                </div>
+                <div class="card-actions">
+                    <button class="fav-btn" data-id="1" onclick="State.toggleFavorite(1)">&#9829;</button>
+                    <button class="btn btn-primary btn-buy" onclick="State.addToCart(1)">شراء</button>
+                </div>
+            </div>
+
+            <!-- Book 2 -->
+            <div class="book-card">
+                <a href="book-detail.html?id=2" style="display: block;">
+                    <div class="book-cover">
+                        <img src="photo_2025-12-23_14-46-19.jpg" alt="Wicked King"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </a>
+                <div class="book-info">
+                    <a href="book-detail.html?id=2">
+                        <h3 class="book-title">Wicked King</h3>
+                    </a>
+                    <p class="book-author">Holly Black</p>
+                    <p class="book-price">$12.50</p>
+                </div>
+                <div class="card-actions">
+                    <button class="fav-btn" data-id="2" onclick="State.toggleFavorite(2)">&#9829;</button>
+                    <button class="btn btn-primary btn-buy" onclick="State.addToCart(2)">شراء</button>
+                </div>
+            </div>
+
+            <!-- Book 3 -->
+            <div class="book-card">
+                <a href="book-detail.html?id=3" style="display: block;">
+                    <div class="book-cover">
+                        <img src="photo_1_2025-12-23_17-37-43.jpg" alt="Golden Horizon"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </a>
+                <div class="book-info">
+                    <a href="book-detail.html?id=3">
+                        <h3 class="book-title">The Tilting House</h3>
+                    </a>
+                    <p class="book-author">Tom Llewellyn</p>
+                    <p class="book-price">$18.99</p>
+                </div>
+                <div class="card-actions">
+                    <button class="fav-btn" data-id="3" onclick="State.toggleFavorite(3)">&#9829;</button>
+                    <button class="btn btn-primary btn-buy" onclick="State.addToCart(3)">شراء</button>
+                </div>
+            </div>
+
+            <!-- Book 4 -->
+            <!-- Book 4 -->
+            <div class="book-card">
+                <a href="book-detail.html?id=4" style="display: block;">
+                    <div class="book-cover">
+                        <img src="photo_2_2025-12-23_17-37-43.jpg" alt="Crimson Night"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </a>
+                <div class="book-info">
+                    <a href="book-detail.html?id=4">
+                        <h3 class="book-title">Onyx Storm</h3>
+                    </a>
+                    <p class="book-author">Rebecca Yarros</p>
+                    <p class="book-price">$9.99</p>
+                </div>
+                <div class="card-actions">
+                    <button class="fav-btn" data-id="4" onclick="State.toggleFavorite(4)">&#9829;</button>
+                    <button class="btn btn-primary btn-buy" onclick="State.addToCart(4)">شراء</button>
+                </div>
+            </div>
+
+            <!-- Book 5 -->
+            <div class="book-card">
+                <a href="book-detail.html?id=5" style="display: block;">
+                    <div class="book-cover">
+                        <img src="photo_3_2025-12-23_17-37-43.jpg" alt="Silent Echo"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </a>
+                <div class="book-info">
+                    <a href="book-detail.html?id=5">
+                        <h3 class="book-title">1984</h3>
+                    </a>
+                    <p class="book-author">George Orwell</p>
+                    <p class="book-price">$11.99</p>
+                </div>
+                <div class="card-actions">
+                    <button class="fav-btn" data-id="5" onclick="State.toggleFavorite(5)">&#9829;</button>
+                    <button class="btn btn-primary btn-buy" onclick="State.addToCart(5)">شراء</button>
+                </div>
+            </div>
+
+            <!-- Book 6 -->
+            <div class="book-card">
+                <a href="book-detail.html?id=6" style="display: block;">
+                    <div class="book-cover">
+                        <img src="photo_4_2025-12-23_17-37-43.jpg" alt="Velocity"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </a>
+                <div class="book-info">
+                    <a href="book-detail.html?id=6">
+                        <h3 class="book-title">Velocity</h3>
+                    </a>
+                    <p class="book-author">C. Punk</p>
+                    <p class="book-price">$15.49</p>
+                </div>
+                <div class="card-actions">
+                    <button class="fav-btn" data-id="6" onclick="State.toggleFavorite(6)">&#9829;</button>
+                    <button class="btn btn-primary btn-buy" onclick="State.addToCart(6)">شراء</button>
+                </div>
+            </div>
+
+            <!-- Book 7 -->
+            <div class="book-card">
+                <a href="book-detail.html?id=7" style="display: block;">
+                    <div class="book-cover">
+                        <img src="photo_5_2025-12-23_17-37-43.jpg" alt="Ancient Roots"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </a>
+                <div class="book-info">
+                    <a href="book-detail.html?id=7">
+                        <h3 class="book-title">Ancient Roots</h3>
+                    </a>
+                    <p class="book-author">F. Green</p>
+                    <p class="book-price">$13.75</p>
+                </div>
+                <div class="card-actions">
+                    <button class="fav-btn" data-id="7" onclick="State.toggleFavorite(7)">&#9829;</button>
+                    <button class="btn btn-primary btn-buy" onclick="State.addToCart(7)">شراء</button>
+                </div>
+            </div>
+
+            <!-- Book 8 -->
+            <div class="book-card">
+                <a href="book-detail.html?id=8" style="display: block;">
+                    <div class="book-cover">
+                        <img src="photo_6_2025-12-23_17-37-43.jpg" alt="Stardust Memories"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </a>
+                <div class="book-info">
+                    <a href="book-detail.html?id=8">
+                        <h3 class="book-title">Fourth Wing</h3>
+                    </a>
+                    <p class="book-author">Rebecca Yarros</p>
+                    <p class="book-price">$10.99</p>
+                </div>
+                <div class="card-actions">
+                    <button class="fav-btn" data-id="8" onclick="State.toggleFavorite(8)">&#9829;</button>
+                    <button class="btn btn-primary btn-buy" onclick="State.addToCart(8)">شراء</button>
+                </div>
+            </div>
+
+            <!-- Book 9 -->
+            <div class="book-card">
+                <a href="book-detail.html?id=9" style="display: block;">
+                    <div class="book-cover">
+                        <img src="photo_7_2025-12-23_17-37-43.jpg" alt="Quantum Leap"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </a>
+                <div class="book-info">
+                    <a href="book-detail.html?id=9">
+                        <h3 class="book-title">Harry Potter</h3>
+                    </a>
+                    <p class="book-author">J.K. Rowling</p>
+                    <p class="book-price">$16.99</p>
+                </div>
+                <div class="card-actions">
+                    <button class="fav-btn" data-id="9" onclick="State.toggleFavorite(9)">&#9829;</button>
+                    <button class="btn btn-primary btn-buy" onclick="State.addToCart(9)">شراء</button>
+                </div>
+            </div>
+
+            <!-- Book 10 -->
+            <div class="book-card">
+                <a href="book-detail.html?id=10" style="display: block;">
+                    <div class="book-cover">
+                        <img src="photo_8_2025-12-23_17-37-43.jpg" alt="Velvet Shadow"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </a>
+                <div class="book-info">
+                    <a href="book-detail.html?id=10">
+                        <h3 class="book-title">Devils</h3>
+                    </a>
+                    <p class="book-author">Unknown</p>
+                    <p class="book-price">$12.00</p>
+                </div>
+                <div class="card-actions">
+                    <button class="fav-btn" data-id="10" onclick="State.toggleFavorite(10)">&#9829;</button>
+                    <button class="btn btn-primary btn-buy" onclick="State.addToCart(10)">شراء</button>
+                </div>
+            </div>
+
+            <!-- Book 11 -->
+            <div class="book-card">
+                <a href="book-detail.html?id=11" style="display: block;">
+                    <div class="book-cover">
+                        <img src="photo_9_2025-12-23_17-37-43.jpg" alt="Solar Flare"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </a>
+                <div class="book-info">
+                    <a href="book-detail.html?id=11">
+                        <h3 class="book-title">Solar Flare</h3>
+                    </a>
+                    <p class="book-author">H. Heat</p>
+                    <p class="book-price">$14.50</p>
+                </div>
+                <div class="card-actions">
+                    <button class="fav-btn" data-id="11" onclick="State.toggleFavorite(11)">&#9829;</button>
+                    <button class="btn btn-primary btn-buy" onclick="State.addToCart(11)">شراء</button>
+                </div>
+            </div>
+
+            <!-- Book 12 -->
+            <div class="book-card">
+                <a href="book-detail.html?id=12" style="display: block;">
+                    <div class="book-cover">
+                        <img src="photo_10_2025-12-23_17-37-43.jpg" alt="Lunar Tides"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </a>
+                <div class="book-info">
+                    <a href="book-detail.html?id=12">
+                        <h3 class="book-title">Who's There?</h3>
+                    </a>
+                    <p class="book-author">M. Moon</p>
+                    <p class="book-price">$9.50</p>
+                </div>
+                <div class="card-actions">
+                    <button class="fav-btn" data-id="12" onclick="State.toggleFavorite(12)">&#9829;</button>
+                    <button class="btn btn-primary btn-buy" onclick="State.addToCart(12)">شراء</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <a href="index.html" class="logo" style="font-size: 1.5rem;">KITABI</a>
+            </div>
+            <div class="footer-section">
+                <h3>تم إنشاء المشروع بواسطة</h3>
+                <div class="creator-list">
+                    <span class="creator-name">Anss Abu Arqub</span>
+                    <span class="creator-name">mohanned salah el melady</span>
+                    <span class="creator-name">abdalrahman mohammed zagab</span>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>المؤسسة التعليمية</h3>
+                <div class="institution-tag">
+                    <p style="color: white; font-weight: 600;">كلية التقنية الالكترونية-طرابلس</p>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2025 مكتبة KITABI. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Login Required Modal -->
+    <div id="login-required" class="modal-overlay">
+        <div class="modal-content">
+            <a href="#" class="modal-close">&times;</a>
+            <div style="font-size: 3rem; margin-bottom: 1rem;">&#128274;</div>
+            <h3 style="margin-bottom: 1rem;">تسجيل الدخول مطلوب</h3>
+            <p style="color: var(--color-text-muted); margin-bottom: 2rem;">يجب عليك تسجيل الدخول لشراء الكتب أو إضافتها
+                لفضلاتك.</p>
+            <a href="login.html" class="btn btn-primary btn-full">سجل دخولك الآن</a>
+        </div>
+    </div>
+
+    <script src="state.js"></script>
+    <script src="library.js"></script>
+</body>
+
+</html>

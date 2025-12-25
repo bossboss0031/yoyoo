@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KITABI مكتبة | اكتشف مغامرتك القادمة</title>
+    <!-- ربط الخطوط من جوجل -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Tajawal:wght@300;400;700;800&display=swap"
+        rel="stylesheet">
+    <!-- ربط ملفات التنسيق CSS -->
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- رأس الصفحة: يحتوي على الشعار وشريط التنقل -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">KITABI</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="library.html">المكتبة</a></li>
+                    <li><a href="mybooks.html">كتبي</a></li>
+                    <li><a href="favorites.html">المفضلة</a></li>
+                    <li><a href="cart.html">السلة</a></li>
+                    <li><a href="login.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">دخول</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- القسم الرئيسي (Hero): عرض ترحيبي للموقع -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>افتح نافذة على <br><span class="gradient-text">قصص لا نهائية</span></h1>
+                    <p>انغمس في مجموعة مختارة من الروائع الرقمية. نظم، اقرأ، واستكشف كتبك المفضلة في بيئة متميزة مصممة
+                        للقراء.</p>
+                    <div class="hero-buttons">
+                        <a href="library.html" class="btn btn-primary">تصفح المكتبة</a>
+                        <a href="login.html" class="btn">دخول الأعضاء</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <!-- عرض ثلاثي الأبعاد لغلاف كتاب مميز -->
+                    <div class="float-card">
+                        <div class="book-spine"></div>
+                        <div class="book-cover">
+                            <img src="photo_2025-12-23_17-57-03.jpg" alt="Featured Book Cover"
+                                style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الكتب الأكثر رواجاً -->
+        <section class="featured container">
+            <h2>الأكثر رواجاً</h2>
+            <div class="grid-preview">
+                <div class="card-preview">
+                    <img src="photo_2025-12-23_13-33-15.jpg" alt="Trending Book 1">
+                </div>
+                <div class="card-preview">
+                    <img src="photo_2025-12-23_14-14-15.jpg" alt="Trending Book 2">
+                </div>
+                <div class="card-preview">
+                    <img src="photo_2025-12-23_14-14-17.jpg" alt="Trending Book 3">
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم نموذج التقييم والتعليقات -->
+        <section class="feedback container">
+            <div class="glass-card feedback-form-container">
+                <h2>شاركنا رأيك</h2>
+                <p>رأيك يهمنا لتطوير مكتبة KITABI</p>
+                <form id="feedbackForm">
+                    <div class="form-group">
+                        <label for="fb-name">الاسم</label>
+                        <input type="text" id="fb-name" required placeholder="أدخل اسمك">
+                    </div>
+                    <div class="form-group">
+                        <label for="fb-email">البريد الإلكتروني</label>
+                        <input type="email" id="fb-email" required placeholder="example@mail.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="fb-message">رسالتك</label>
+                        <textarea id="fb-message" required placeholder="اكتب رأيك هنا..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">إرسال التقييم</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ربط ملفات الجافا سكريبت -->
+    <script src="state.js"></script>
+    <script src="index.js"></script>
+
+    <!-- تذييل الصفحة (Footer) -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <a href="index.html" class="logo" style="font-size: 1.5rem;">KITABI</a>
+                <p style="margin-top: 1rem; color: var(--color-text-muted); max-width: 300px;">بوابتك الرقمية نحو عالم
+                    من المعرفة والقصص الملهمة.</p>
+            </div>
+            <div class="footer-section">
+                <h3>تم إنشاء المشروع بواسطة</h3>
+                <div class="creator-list">
+                    <span class="creator-name">Anss Abu Arqub</span>
+                    <span class="creator-name">mohanned salah el melady</span>
+                    <span class="creator-name">abdalrahman mohammed zagab</span>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>المؤسسة التعليمية</h3>
+                <div class="institution-tag">
+                    <p style="color: white; font-weight: 600;">كلية التقنية الالكترونية-طرابلس</p>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2025 مكتبة KITABI. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

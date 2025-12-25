@@ -1,0 +1,29 @@
+.reader-header {
+    background: rgba(var(--color-bg-h), 15%, 10%, 0.95);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    z-index: 10;
+}
+
+.reader-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--color-text-main);
+}
+
+.reader-content {
+    flex-grow: 1;
+    background: #2a2a35;
+    position: relative;
+    height: calc(100vh - 70px);
+}
+
+.reader-content iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}

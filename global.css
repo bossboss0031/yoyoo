@@ -1,0 +1,355 @@
+:root {
+    /* لوحة الألوان للمظهر الداكن المتميز - HSL */
+    --color-bg-h: 220;
+    --color-bg-s: 15%;
+    --color-bg-l: 10%;
+
+    --color-primary-h: 260;
+    --color-primary-s: 100%;
+    --color-primary-l: 65%;
+
+    --color-accent-h: 310;
+    --color-accent-s: 100%;
+    --color-accent-l: 60%;
+
+    --color-text-main: hsl(0, 0%, 95%);
+    --color-text-muted: hsl(220, 10%, 70%);
+
+    --bg-main: hsl(var(--color-bg-h), var(--color-bg-s), var(--color-bg-l));
+    --bg-card: hsla(var(--color-bg-h), var(--color-bg-s), 15%, 0.7);
+    --bg-glass: hsla(var(--color-bg-h), var(--color-bg-s), 20%, 0.4);
+
+    --primary: hsl(var(--color-primary-h), var(--color-primary-s), var(--color-primary-l));
+    --accent: hsl(var(--color-accent-h), var(--color-accent-s), var(--color-accent-l));
+    --gradient-main: linear-gradient(135deg, var(--primary), var(--accent));
+
+    /* الحواف والظلال */
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+
+    --shadow-glow: 0 0 20px hsla(var(--color-primary-h), 100%, 50%, 0.3);
+    /* الخطوط - إضافة خط Tajawal لدعم اللغة العربية */
+    --font-main: 'Outfit', 'Tajawal', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--bg-main);
+    color: var(--color-text-main);
+    line-height: 1.6;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* تأثير الفقاعات الملونة في الخلفية */
+body::before {
+    content: '';
+    position: absolute;
+    top: -10%;
+    left: -10%;
+    width: 50vw;
+    height: 50vw;
+    background: var(--primary);
+    filter: blur(150px);
+    opacity: 0.2;
+    border-radius: 50%;
+    z-index: -1;
+    animation: blob-float 20s infinite alternate;
+}
+
+body::after {
+    content: '';
+    position: absolute;
+    bottom: -10%;
+    right: -10%;
+    width: 40vw;
+    height: 40vw;
+    background: var(--accent);
+    filter: blur(150px);
+    opacity: 0.2;
+    border-radius: 50%;
+    z-index: -1;
+    animation: blob-float 15s infinite alternate-reverse;
+}
+
+@keyframes blob-float {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    100% {
+        transform: translate(50px, 50px) scale(1.1);
+    }
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* تنسيقات عامة (Utilities) */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* الأزرار العامة */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border-radius: var(--radius-sm);
+    background: var(--bg-glass);
+    color: var(--color-text-main);
+    border: 1px solid hsla(0, 0%, 100%, 0.1);
+    backdrop-filter: blur(10px);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    background: hsla(0, 0%, 100%, 0.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary {
+    background: var(--gradient-main);
+    border: none;
+    box-shadow: var(--shadow-glow);
+}
+
+.btn-primary:hover {
+    filter: brightness(1.1);
+    box-shadow: 0 0 30px hsla(var(--color-primary-h), 100%, 50%, 0.5);
+}
+
+.btn-full {
+    width: 100%;
+    text-align: center;
+}
+
+/* تنسيقات النماذج (Forms) المشتركة */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.form-control,
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-md);
+    color: white;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus,
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--accent);
+    outline: none;
+}
+
+/* رسائل التنبيه والفرغيات */
+.empty-msg {
+    text-align: center;
+    padding: 3rem;
+    font-size: 1.2rem;
+    color: var(--color-text-muted);
+}
+
+/* رأس الصفحة (Header) */
+header {
+    padding: 1.5rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+    background: rgba(var(--color-bg-h), 15%, 10%, 0.8);
+    border-bottom: 1px solid hsla(0, 0%, 100%, 0.05);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 800;
+    background: linear-gradient(120deg, #ff6b6b, #f06595, #cc5de8, #845ef7, #5c7cfa, #339af0, #22b8cf, #20c997, #51cf66, #94d82d, #fcc419, #ff922b);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -0.5px;
+    animation: rainbow-text 5s ease-in-out infinite alternate;
+}
+
+@keyframes rainbow-text {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    font-weight: 500;
+    color: var(--color-text-muted);
+    position: relative;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--color-text-main);
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--gradient-main);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+/* تذييل الصفحة (Footer) */
+footer {
+    padding: 4rem 0 3rem;
+    margin-top: 6rem;
+    background: hsla(var(--color-bg-h), var(--color-bg-s), 5%, 0.8);
+    border-top: 1px solid hsla(0, 0%, 100%, 0.05);
+    backdrop-filter: blur(15px);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.footer-section h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-text-main);
+    position: relative;
+    display: inline-block;
+}
+
+.footer-section h3::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    right: 0;
+    width: 40px;
+    height: 2px;
+    background: var(--gradient-main);
+}
+
+.creator-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.creator-name {
+    color: var(--color-text-muted);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.creator-name::before {
+    content: '•';
+    color: var(--primary);
+}
+
+.creator-name:hover {
+    color: var(--color-text-main);
+    transform: translateX(-5px);
+}
+
+.institution-tag {
+    background: var(--bg-glass);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: inline-block;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid hsla(0, 0%, 100%, 0.05);
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+}
+
+/* استجابة الموقع (Responsive) وتحسينات RTL */
+@media (max-width: 600px) {
+    header .container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+[dir="rtl"] .creator-name:hover {
+    transform: translateX(-5px);
+}
+
+[dir="rtl"] .modal-close {
+    right: auto;
+    left: 1rem;
+}
